@@ -1,0 +1,61 @@
+[Simple creeper]
+
+creeper_creeper_mod.explosion_radius            (Explosion radius)              int 10
+creeper_creeper_mod.explosion_damage_radius     (Explosion damage radius)       int 4
+creeper_creeper_mod.reach                       (Distanse for activate fuse)    int 4
+creeper_creeper_mod.chance                      (Chance to spawn)               int 10000
+creeper_creeper_mod.interval                    (Interval to spawn)             int 30
+creeper_creeper_mod.hp_min                      (Minimum HP)                    int 15
+creeper_creeper_mod.hp_max                      (Maximum HP)                    int 30
+creeper_creeper_mod.light_damage_min            (Minimum light for damage)      int 14
+creeper_creeper_mod.light_damage                (Light damage)                  float 0
+creeper_creeper_mod.run_velocity                (Running speed)                 float 2.5
+
+# It is the maximum light when creeper can spawn
+creeper_creeper_mod.max_light                   (Max light)                     int 8
+
+# It is how far creeper can see
+creeper_creeper_mod.view_range                  (View range)                    int 18
+
+# In this time don't work
+creeper_creeper_mod.damage                      (Damage value)                  int 25
+
+# Force explode with flint and steel
+creeper_creeper_mod.force_explode               (Force explode)                 bool false
+creeper_creeper_mod.attack_monsters             (Attack other monsters)         bool false
+creeper_creeper_mod.attack_animals              (Attack other animals)          bool true
+creeper_creeper_mod.attack_npcs                 (Attack other npcs)             bool true
+creeper_creeper_mod.makes_footstep_sound        (Footstep sound)                bool true
+
+
+
+
+
+[Charge creeper]
+charged_creeper_mod.enable                      (Spawn charge creeper)          bool true
+charged_creeper_mod.explosion_radius            (Explosion radius)              int 20
+charged_creeper_mod.explosion_damage_radius     (Explosion damage radius)       int 20
+charged_creeper_mod.reach                       (Distanse for activate fuse)    int 4
+charged_creeper_mod.chance                      (Chance to spawn)               int 100000
+charged_creeper_mod.interval                    (Interval to spawn)             int 120
+charged_creeper_mod.hp_min                      (Minimum HP)                    int 8
+charged_creeper_mod.hp_max                      (Maximum HP)                    int 50
+charged_creeper_mod.light_damage_min            (Minimum light for damage)      int 14
+charged_creeper_mod.light_damage                (Light damage)                  float 0
+charged_creeper_mod.run_velocity                (Running speed)                 float 2.5
+
+# It is the maximum light when creeper can spawn
+charged_creeper_mod.max_light                   (Max light)                     int 8
+
+# It is how far creeper can see
+charged_creeper_mod.view_range                  (View range)                    int 16
+
+# In this time don't work
+charged_creeper_mod.damage                      (Damage value)                  int 50
+
+# Force explode with flint and steel
+charged_creeper_mod.force_explode               (Force explode)                 bool false
+charged_creeper_mod.attack_monsters             (Attack other monsters)         bool false
+charged_creeper_mod.attack_animals              (Attack other animals)          bool false
+charged_creeper_mod.attack_npcs                 (Attack other npcs)             bool false
+charged_creeper_mod.makes_footstep_sound        (Footstep sound)                bool true
