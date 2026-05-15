@@ -86,10 +86,10 @@ local register_creeper_defination = {
 	stop_to_explode = false,
 	drops = {
 		{
-			name = "default:gunpowder",
+			name = "techage:gun_powder",
 			chance = 1,
 			min = 0,
-			max = 2,
+			max = 4,
 		}
 	},
 	sounds = {
