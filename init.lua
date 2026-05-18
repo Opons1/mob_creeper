@@ -227,7 +227,7 @@ mobs:spawn({
 	chance = user_chance,
 	interval = user_interval,
 	min_height = -31000,
-	max_height = 31000
+	max_height = -10
 })
 
 if charge_enable then
@@ -239,7 +239,7 @@ if charge_enable then
 		chance = charge_chance,
 		interval = charge_interval,
 		min_height = -31000,
-		max_height = 31000
+		max_height = -10
 	})
 end
 
