@@ -86,10 +86,10 @@ local register_creeper_defination = {
 	stop_to_explode = false,
 	drops = {
 		{
-			name = "default:gunpowder",
+			name = "techage:gun_powder",
 			chance = 1,
 			min = 0,
-			max = 2,
+			max = 4,
 		}
 	},
 	sounds = {
@@ -227,7 +227,7 @@ mobs:spawn({
 	chance = user_chance,
 	interval = user_interval,
 	min_height = -31000,
-	max_height = 31000
+	max_height = -10
 })
 
 if charge_enable then
@@ -239,7 +239,7 @@ if charge_enable then
 		chance = charge_chance,
 		interval = charge_interval,
 		min_height = -31000,
-		max_height = 31000
+		max_height = -10
 	})
 end
 
